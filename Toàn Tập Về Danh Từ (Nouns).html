@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toàn Tập Về Danh Từ (Nouns) 🍎</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Be Vietnam Pro & Baloo 2 (hỗ trợ đầy đủ bộ dấu tiếng Việt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --olive-dark: #4f543e;
+      --olive-text: #4b5338;
+      --olive-mid: #8fa35e;
+      --olive-light: #a5b877;
+      --sage-bg: #d9e8c5;
+      --cream-bar: #eef0d5;
+      --cream-card: #fcf5d8;
+      --cream-inner: #fffef8;
+      --butter-yellow: #eef29e;
+      --apple-red: #d94c4c;
+      --apple-red-dark: #b83737;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: var(--olive-text);
+      margin: 0;
+      min-height: 100vh;
+      /* Nền caro xanh pastel dịu mắt giống ảnh mẫu */
+      background-color: #dce9cc;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.35) 50%, transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.35) 50%, transparent 50%),
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.65) 0 3px, transparent 4px),
+        radial-gradient(circle at 80% 35%, rgba(255, 255, 255, 0.6) 0 2.5px, transparent 3.5px),
+        radial-gradient(circle at 12% 75%, rgba(255, 255, 255, 0.55) 0 3px, transparent 4px),
+        radial-gradient(circle at 88% 82%, rgba(255, 255, 255, 0.6) 0 3px, transparent 4px);
+      background-size: 48px 48px, 48px 48px, 180px 180px, 220px 220px, 200px 200px, 240px 240px;
+      padding: 18px 12px 32px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .font-display {
+      font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+    }
+
+    /* Khung cửa sổ trình duyệt chính */
+    .browser-window {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 22px;
+      border: 3px solid var(--olive-dark);
+      background-color: var(--cream-card);
+      box-shadow: 0 12px 30px rgba(79, 84, 62, 0.18), 0 4px 0 rgba(79, 84, 62, 0.12);
+      overflow: hidden;
+    }
+
+    /* Thanh tab trên cùng có họa tiết xanh olive chấm bi/sao mờ */
+    .tab-bar {
+      background-color: #93aa64;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.08) 0, rgba(255,255,255,0.08) 6px, transparent 6px, transparent 12px),
+        radial-gradient(rgba(255,255,255,0.22) 1.5px, transparent 1.5px);
+      background-size: 24px 24px, 18px 18px;
+      padding: 14px 16px 0;
+      border-bottom: 2.5px solid var(--olive-dark);
+    }
+
+    .folder-tab {
+      background-color: #e6ecd3;
+      color: var(--olive-text);
+      border: 2.5px solid var(--olive-dark);
+      border-bottom: none;
+      border-radius: 16px 16px 0 0;
+      padding: 8px 18px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+      position: relative;
+      top: 2px;
+    }
+
+    .folder-tab:hover {
+      background-color: #f6f8eb;
+      transform: translateY(-2px);
+    }
+
+    .folder-tab.active {
+      background-color: #fffdf2;
+      color: #3f462d;
+      padding-bottom: 10px;
+      z-index: 2;
+    }
+
+    /* Thanh địa chỉ URL */
+    .address-bar {
+      background-color: var(--cream-bar);
+      border-bottom: 2.5px solid var(--olive-dark);
+      padding: 9px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 2px solid var(--olive-dark);
+      background-color: #fffdf2;
+      color: var(--olive-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .nav-btn:hover {
+      background-color: #e8f0cf;
+      transform: scale(1.06);
+    }
+
+    .nav-btn:active {
+      transform: scale(0.95);
+    }
+
+    .url-pill {
+      flex: 1;
+      background-color: #fffdf2;
+      border: 2px solid var(--olive-dark);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #5d6646;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Banner Hero chuyển sắc xanh caro sang vàng bơ */
+    .hero-banner {
+      position: relative;
+      background: linear-gradient(105deg, #b8cb8a 0%, #c8da99 42%, #eef29e 100%);
+      border-bottom: 2.5px solid var(--olive-dark);
+      padding: 26px 24px;
+      overflow: hidden;
+    }
+
+    .hero-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(90deg, rgba(255,255,255,0.22) 50%, transparent 50%),
+        linear-gradient(rgba(255,255,255,0.22) 50%, transparent 50%);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    /* Khối thẻ nội dung kiểu Information! / Important! */
+    .cozy-card {
+      background-color: var(--cream-card);
+      border: 2.5px solid #94a362;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 3px 0 rgba(148, 163, 98, 0.25);
+      position: relative;
+    }
+
+    .cozy-card-header {
+      background-color: #fffef8;
+      border: 2.5px solid #94a362;
+      border-radius: 11px;
+      padding: 6px 14px;
+      font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: #5c683d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .cozy-inner {
+      background-color: var(--cream-inner);
+      border: 2px solid #e3e8cc;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    /* Footer kẻ sọc xanh olive */
+    .browser-footer-plaid {
+      background-color: #93aa64;
+      background-image:
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.09) 0, rgba(255,255,255,0.09) 8px, transparent 8px, transparent 16px);
+      height: 22px;
+      border-top: 2.5px solid var(--olive-dark);
+    }
+
+    .footer-stripes {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 36px;
+      position: relative;
+    }
+
+    .footer-stripes > div:nth-child(1) { background-color: #c2d4a5; }
+    .footer-stripes > div:nth-child(2) { background-color: #9bb377; }
+    .footer-stripes > div:nth-child(3) { background-color: #87a063; }
+    .footer-stripes > div:nth-child(4) { background-color: #a9c088; }
+    .footer-stripes > div:nth-child(5) { background-color: #7c9558; }
+
+    /* Hiệu ứng chuyển tab */
+    .tab-panel {
+      display: none;
+      animation: fadeSlide 0.25s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Nút đáp án trắc nghiệm */
+    .quiz-option {
+      width: 100%;
+      text-align: left;
+      background-color: #fffef8;
+      border: 2px solid #c7d1a7;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--olive-text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.15s ease;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      background-color: #f3f7e3;
+      border-color: #8fa35e;
+      transform: translateY(-1px);
+    }
+
+    .quiz-option:disabled {
+      cursor: default;
+    }
+
+    .quiz-option.correct {
+      background-color: #dff4d2;
+      border-color: #4f8f3f;
+      color: #2c5b22;
+    }
+
+    .quiz-option.wrong {
+      background-color: #fde4e4;
+      border-color: #c95252;
+      color: #8d2b2b;
+    }
+
+    .quiz-option .opt-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background-color: #eef2d9;
+      border: 1.5px solid #94a362;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .quiz-option.correct .opt-badge {
+      background-color: #4f8f3f;
+      border-color: #3a6e2d;
+      color: #fff;
+    }
+
+    .quiz-option.wrong .opt-badge {
+      background-color: #c95252;
+      border-color: #a13a3a;
+      color: #fff;
+    }
+
+    /* Hộp giải thích hiện ngay dưới câu hỏi */
+    .explanation-box {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background-color: #f7f9e8;
+      border: 2px dashed #94a362;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .explanation-box.is-correct {
+      background-color: #edf9e6;
+      border-color: #5b994b;
+    }
+
+    .explanation-box.is-wrong {
+      background-color: #fff2f2;
+      border-color: #d46a6a;
+    }
+
+    /* Nút lọc câu hỏi */
+    .filter-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 2px solid #94a362;
+      background-color: #fffef8;
+      color: #4b5338;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      background-color: #eef2d9;
+    }
+
+    .filter-pill.active {
+      background-color: #8fa35e;
+      border-color: #4f543e;
+      color: #ffffff;
+    }
+
+    /* Tối ưu mobile */
+    @media (max-width: 640px) {
+      .folder-tab {
+        padding: 7px 11px;
+        font-size: 0.8rem;
+        gap: 4px;
+      }
+      .hero-banner {
+        padding: 20px 16px;
+      }
+      .url-pill {
+        font-size: 0.8rem;
+        padding: 4px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cửa sổ trình duyệt retro chính -->
+  <div class="browser-window">
+
+    <!-- 1. Thanh Tab thư mục -->
+    <div class="tab-bar flex items-end justify-center sm:justify-start gap-1.5 sm:gap-2 overflow-x-auto">
+      <button class="folder-tab active" data-tab="ly-thuyet" onclick="switchTab('ly-thuyet')" aria-selected="true">
+        <svg class="w-4 h-4 text-[#5d683d] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span>Lý thuyết</span>
+      </button>
+
+      <button class="folder-tab" data-tab="duoi-tu" onclick="switchTab('duoi-tu')" aria-selected="false">
+        <svg class="w-4 h-4 text-[#5d683d] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/>
+        </svg>
+        <span>Đuôi từ &amp; Phân loại</span>
+      </button>
+
+      <button class="folder-tab" data-tab="bai-tap" onclick="switchTab('bai-tap')" aria-selected="false">
+        <svg class="w-4 h-4 text-[#5d683d] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 11l3 3L22 4"/>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+        </svg>
+        <span>Bài tập (25 câu)</span>
+      </button>
+    </div>
+
+    <!-- 2. Thanh địa chỉ (Address Bar) -->
+    <div class="address-bar">
+      <div class="flex items-center gap-1.5">
+        <button class="nav-btn" onclick="goHistory(-1)" title="Quay lại">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <button class="nav-btn" onclick="goHistory(1)" title="Tiến tới">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+        <button class="nav-btn" onclick="refreshCurrentTab()" title="Làm mới trang">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <polyline points="21 3 21 9 15 9"/>
+          </svg>
+        </button>
+      </div>
+
+      <div id="urlDisplay" class="url-pill">english-nouns.study/ly-thuyet</div>
+
+      <!-- Nút bật / tắt âm thanh -->
+      <button id="soundToggleBtn" class="nav-btn w-auto px-3 gap-1.5 text-sm font-bold" onclick="toggleSound()" title="Bật/Tắt âm thanh">
+        <span id="soundIcon">🔊</span>
+      </button>
+    </div>
+
+    <!-- 3. Banner Hero -->
+    <div class="hero-banner">
+      <div class="relative z-10 flex items-center justify-between gap-4">
+        <div class="max-w-xl">
+          <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#4f5932] tracking-tight drop-shadow-[0_2px_0_rgba(255,255,255,0.65)]">
+            Toàn Tập Về Danh Từ!
+          </h1>
+          <p class="mt-2 text-sm sm:text-base font-bold text-[#5a663b]">
+            Hệ thống hóa vị trí, phân loại, đuôi nhận biết &amp; 25 câu hỏi trắc nghiệm trọng tâm
+          </p>
+
+          <!-- Nét vẽ doodle dễ thương -->
+          <div class="mt-3 flex items-center gap-4 text-[#6d594e]">
+            <svg class="w-10 h-5" viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+              <path d="M3 6h22M5 14h26"/>
+            </svg>
+            <svg class="w-12 h-8" viewBox="0 0 50 32" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round">
+              <path d="M4 22c6-16 20-16 20-4s-12 10-8-4c4-14 22-8 28 8"/>
+            </svg>
+            <svg class="w-6 h-6 text-[#fff9b8]" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Hình quả táo đỏ khổng lồ lấp ló bên phải -->
+        <div class="hidden sm:block shrink-0 apple-float -mr-6 -mb-8">
+          <svg class="w-36 h-36 md:w-44 md:h-44 drop-shadow-md" viewBox="0 0 140 140" fill="none">
+            <!-- Cuống táo -->
+            <path d="M74 28c0-10 8-18 16-19" stroke="#6d513e" stroke-width="6" stroke-linecap="round"/>
+            <!-- Lá xanh -->
+            <path d="M72 30c-18-16-34-4-32 10 16 4 30-2 32-10z" fill="#90b865" stroke="#5b7a38" stroke-width="3"/>
+            <!-- Thân táo đỏ -->
+            <path d="M70 36c-22-16-54 6-46 46 6 28 24 44 38 40 5-2 8-4 8-4s3 2 8 4c14 4 32-12 38-40 8-40-24-62-46-46z" fill="#d94c4c"/>
+            <!-- Phần ruột táo kem đáng yêu -->
+            <path d="M84 56c-12-8-26 2-26 22 0 18 14 34 30 30 14-4 22-22 18-36-2-10-12-12-22-16z" fill="#fffbe6"/>
+            <!-- Hạt táo -->
+            <ellipse cx="78" cy="78" rx="4" ry="7" transform="rotate(-14 78 78)" fill="#5c4638"/>
+            <ellipse cx="92" cy="82" rx="4" ry="7" transform="rotate(14 92 82)" fill="#5c4638"/>
+            <!-- Điểm sáng bóng -->
+            <ellipse cx="42" cy="60" rx="5" ry="10" transform="rotate(20 42 60)" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Khu vực nội dung chính (chuyển đổi giữa 3 tab) -->
+    <main class="p-4 sm:p-6 bg-[#f9f4da]">
+
+      <!-- ==================== TAB 1: LÝ THUYẾT ==================== -->
+      <section id="panel-ly-thuyet" class="tab-panel active">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <!-- Thẻ giới thiệu nhanh giống "Information !" -->
+          <div class="cozy-card md:col-span-2">
+            <div class="cozy-card-header">
+              <span>Phần 1: Vị trí &amp; Chức năng của Danh từ !</span>
+              <!-- Sticker táo mini -->
+              <svg class="w-8 h-8 -mr-1 -mt-3 rotate-12 shrink-0" viewBox="0 0 64 64">
+                <path d="M32 16c0-5 4-9 8-10" stroke="#6d513e" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M30 16c-8-7-15-2-14 5 7 2 13-1 14-5z" fill="#90b865"/>
+                <path d="M32 19c-10-7-24 3-20 20 3 12 10 19 16 17 2-1 4-2 4-2s2 1 4 2c6 2 13-5 16-17 4-17-10-27-20-20z" fill="#d94c4c"/>
+                <ellipse cx="38" cy="36" rx="9" ry="11" fill="#fffbe6"/>
+                <circle cx="36" cy="35" r="2" fill="#5c4638"/>
+                <circle cx="41" cy="37" r="2" fill="#5c4638"/>
+              </svg>
+            </div>
+            <div class="cozy-inner text-sm sm:text-base leading-relaxed">
+              <p class="font-semibold">
+                Danh từ (<span class="px-2 py-0.5 rounded bg-[#eef2d9] font-bold">Noun - N</span>) là từ loại dùng để gọi tên người, sự vật, địa điểm, hiện tượng hoặc khái niệm. Dưới đây là <strong>5 vị trí vàng</strong> giúp bạn nhận diện danh từ siêu nhanh trong mọi câu tiếng Anh!
+              </p>
+            </div>
+          </div>
+
+          <!-- Quy tắc 1: Làm Chủ ngữ (S) -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>1. Làm Chủ ngữ (S)</span>
+              <svg class="w-7 h-7 text-[#6b7d42]" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="11" r="5" fill="#f7c95c" stroke="#5c683d" stroke-width="2"/>
+                <path d="M8 25c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#a8c67e" stroke="#5c683d" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2 text-sm sm:text-[0.95rem]">
+              <p>Đứng đầu câu, trước động từ chính để thực hiện hoặc làm chủ hành động.</p>
+              <div class="bg-[#f7f9e8] border border-[#dce3c3] rounded-xl p-2.5">
+                <p class="text-xs font-extrabold uppercase tracking-wide text-[#708049] mb-1">Ví dụ minh họa:</p>
+                <p>• <strong class="underline decoration-[#d94c4c] decoration-2">Education</strong> is important.</p>
+                <p>• <strong class="underline decoration-[#d94c4c] decoration-2">The weather</strong> is nice today.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quy tắc 2: Làm Tân ngữ (O) -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>2. Làm Tân ngữ (O)</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <rect x="6" y="7" width="20" height="18" rx="3" fill="#e8b8a0" stroke="#5c683d" stroke-width="2"/>
+                <path d="M12 7v18" stroke="#5c683d" stroke-width="2"/>
+                <path d="M16 12h6M16 16h6" stroke="#fffef8" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2 text-sm sm:text-[0.95rem]">
+              <p>Đứng sau các Động từ thường (Ngoại động từ) để nhận tác động của hành động.</p>
+              <div class="bg-[#f7f9e8] border border-[#dce3c3] rounded-xl p-2.5">
+                <p class="text-xs font-extrabold uppercase tracking-wide text-[#708049] mb-1">Ví dụ minh họa:</p>
+                <p>• She bought a new <strong class="underline decoration-[#d94c4c] decoration-2">car</strong>.</p>
+                <p>• I read a <strong class="underline decoration-[#d94c4c] decoration-2">book</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quy tắc 3: Sau Tính từ -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>3. Sau Tính từ</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <rect x="5" y="7" width="22" height="14" rx="2" fill="#d5e5b8" stroke="#5c683d" stroke-width="2"/>
+                <path d="M3 23h26l-2 3H5l-2-3z" fill="#94a362" stroke="#5c683d" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2 text-sm sm:text-[0.95rem]">
+              <p>Đứng sau Tính từ miêu tả (Adj) hoặc Tính từ sở hữu (<em>my, your, his, her...</em>).</p>
+              <div class="bg-[#f7f9e8] border border-[#dce3c3] rounded-xl p-2.5">
+                <p class="text-xs font-extrabold uppercase tracking-wide text-[#708049] mb-1">Ví dụ minh họa:</p>
+                <p>• He is a smart <strong class="underline decoration-[#d94c4c] decoration-2">student</strong>.</p>
+                <p>• This is my <strong class="underline decoration-[#d94c4c] decoration-2">laptop</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quy tắc 4: Sau Giới từ -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>4. Sau Giới từ</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <path d="M12 22V10l12-3v12" stroke="#5c683d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="9" cy="22" r="3.5" fill="#e87c7c" stroke="#5c683d" stroke-width="2"/>
+                <circle cx="21" cy="19" r="3.5" fill="#e87c7c" stroke="#5c683d" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2 text-sm sm:text-[0.95rem]">
+              <p>Đứng ngay sau các giới từ thông dụng như: <em>in, on, at, about, for, with...</em></p>
+              <div class="bg-[#f7f9e8] border border-[#dce3c3] rounded-xl p-2.5">
+                <p class="text-xs font-extrabold uppercase tracking-wide text-[#708049] mb-1">Ví dụ minh họa:</p>
+                <p>• He is interested in <strong class="underline decoration-[#d94c4c] decoration-2">music</strong>.</p>
+                <p>• Thank you for your <strong class="underline decoration-[#d94c4c] decoration-2">help</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quy tắc 5: Sau từ hạn định -->
+          <div class="cozy-card md:col-span-2">
+            <div class="cozy-card-header">
+              <span>5. Sau Từ hạn định (Mạo từ / Lượng từ)</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="6" fill="#ffd966" stroke="#5c683d" stroke-width="2"/>
+                <path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2" stroke="#d49b27" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cozy-inner flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm sm:text-[0.95rem]">
+              <p class="sm:w-1/2">Đứng sau mạo từ (<strong>a, an, the</strong>) hoặc từ chỉ số lượng (<strong>some, many, any...</strong>).</p>
+              <div class="bg-[#f7f9e8] border border-[#dce3c3] rounded-xl p-3 sm:w-1/2">
+                <p class="text-xs font-extrabold uppercase tracking-wide text-[#708049] mb-1">Ví dụ minh họa:</p>
+                <p>• I need some <strong class="underline decoration-[#d94c4c] decoration-2">information</strong>.</p>
+                <p>• The <strong class="underline decoration-[#d94c4c] decoration-2">sun</strong> is shining.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: ĐUÔI TỪ & PHÂN LOẠI ==================== -->
+      <section id="panel-duoi-tu" class="tab-panel">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <!-- Card 1: Hậu tố chỉ Vật / Sự việc / Khái niệm -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>Hậu tố chỉ Vật / Sự việc / Khái niệm</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <path d="M16 5a7 7 0 0 0-4 12.7V21h8v-3.3A7 7 0 0 0 16 5z" fill="#ffe484" stroke="#5c683d" stroke-width="2"/>
+                <path d="M12.5 24h7M14 27h4" stroke="#5c683d" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2.5 text-sm">
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-tion / -sion</span>
+                <span>action, decision, information</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-ment</span>
+                <span>development, management, environment</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-ness</span>
+                <span>happiness, sadness, weakness</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-ity / -ty</span>
+                <span>ability, reality, beauty, safety</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-ance / -ence</span>
+                <span>assistance, importance, confidence</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#94a362] text-white font-display font-semibold shrink-0">-ism</span>
+                <span>capitalism, criticism, tourism</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Hậu tố chỉ Người -->
+          <div class="cozy-card">
+            <div class="cozy-card-header">
+              <span>Hậu tố chỉ Người</span>
+              <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="10" r="5" fill="#f7c8a8" stroke="#5c683d" stroke-width="2"/>
+                <path d="M7 26c0-5 4-9 9-9s9 4 9 9" fill="#9fb875" stroke="#5c683d" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cozy-inner space-y-2.5 text-sm">
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#d96c5b] text-white font-display font-semibold shrink-0">-er / -or</span>
+                <span>teacher, doctor, actor, manager</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#d96c5b] text-white font-display font-semibold shrink-0">-ist</span>
+                <span>scientist, dentist, specialist</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#d96c5b] text-white font-display font-semibold shrink-0">-ee</span>
+                <span>employee, interviewee, trainee</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#d96c5b] text-white font-display font-semibold shrink-0">-ant</span>
+                <span>assistant, accountant, consultant</span>
+              </div>
+              <div class="flex items-start gap-2.5 p-2 rounded-xl bg-[#f7f9e8] border border-[#e3e9cc]">
+                <span class="px-2 py-0.5 rounded-lg bg-[#d96c5b] text-white font-display font-semibold shrink-0">-an / -ian</span>
+                <span>musician, magician, civilian</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Ghi nhớ đặc biệt - Phân loại Danh từ -->
+          <div class="cozy-card md:col-span-2">
+            <div class="cozy-card-header">
+              <span>Ghi nhớ đặc biệt: Phân loại Danh từ !</span>
+              <span class="px-2.5 py-0.5 rounded-md bg-[#eef29e] border border-[#94a362] text-xs font-extrabold text-[#4b5338]">IMPORTANT</span>
+            </div>
+            <div class="cozy-inner grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+              <!-- Danh từ đếm được -->
+              <div class="rounded-2xl bg-[#f1f7e5] border-2 border-[#9eb572] p-4 flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display font-bold text-lg text-[#4b632e]">1. Đếm được (Countable)</h3>
+                  <!-- Minh họa 2 quả táo đếm được -->
+                  <div class="flex items-center -space-x-1">
+                    <svg class="w-8 h-8" viewBox="0 0 40 40">
+                      <path d="M20 9c0-3 3-5 5-6" stroke="#6d513e" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M19 10c-5-4-10-1-9 3 4 1 8-1 9-3z" fill="#8bb55e"/>
+                      <path d="M20 12c-7-5-16 2-13 13 2 8 7 12 11 11 1-1 2-1 2-1s1 0 2 1c4 1 9-3 11-11 3-11-6-18-13-13z" fill="#d94c4c"/>
+                    </svg>
+                    <svg class="w-8 h-8" viewBox="0 0 40 40">
+                      <path d="M20 9c0-3 3-5 5-6" stroke="#6d513e" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M19 10c-5-4-10-1-9 3 4 1 8-1 9-3z" fill="#8bb55e"/>
+                      <path d="M20 12c-7-5-16 2-13 13 2 8 7 12 11 11 1-1 2-1 2-1s1 0 2 1c4 1 9-3 11-11 3-11-6-18-13-13z" fill="#d94c4c"/>
+                    </svg>
+                  </div>
+                </div>
+                <p class="text-sm leading-relaxed">
+                  Có dạng <strong>số ít</strong> và <strong>số nhiều</strong> (VD: <code class="bg-white px-1.5 py-0.5 rounded border border-[#c6d6a7]">cat → cats</code>).
+                </p>
+                <p class="text-sm">
+                  Đi với: <span class="font-bold text-[#3f6b2c]">many, few, a / an</span>.
+                </p>
+              </div>
+
+              <!-- Danh từ KHÔNG đếm được -->
+              <div class="rounded-2xl bg-[#fff8e6] border-2 border-[#d4b96a] p-4 flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display font-bold text-lg text-[#7a5f22]">2. KHÔNG đếm được</h3>
+                  <!-- Minh họa giọt nước & đồng xu -->
+                  <div class="flex items-center gap-1">
+                    <svg class="w-7 h-7" viewBox="0 0 32 32">
+                      <path d="M16 4c0 0-9 10-9 16a9 9 0 0 0 18 0c0-6-9-16-9-16z" fill="#7ec4e8" stroke="#477a96" stroke-width="2"/>
+                      <path d="M13 20a3 3 0 0 0 3 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="w-7 h-7" viewBox="0 0 32 32">
+                      <circle cx="16" cy="16" r="10" fill="#f7d560" stroke="#9e7f21" stroke-width="2"/>
+                      <text x="16" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#7a5f14">$</text>
+                    </svg>
+                  </div>
+                </div>
+                <p class="text-sm leading-relaxed">
+                  Luôn ở dạng <strong>số ít</strong>, không đi với <strong>a/an</strong> hoặc số đếm.
+                  (VD: <code class="bg-white px-1.5 py-0.5 rounded border border-[#e3d091]">water, money, advice, information, furniture, luggage</code>).
+                </p>
+                <p class="text-sm">
+                  Đi với: <span class="font-bold text-[#8a6510]">much, little, some</span>.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: BÀI TẬP (25 CÂU) ==================== -->
+      <section id="panel-bai-tap" class="tab-panel">
+        <!-- Thanh tiến độ, bộ đếm đúng/sai & bộ lọc nhanh -->
+        <div class="cozy-card mb-4">
+          <div class="cozy-inner flex flex-col gap-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span id="progressText" class="px-3 py-1 rounded-full bg-[#eef29e] border-2 border-[#6e7d45] font-bold text-[#3f4a28] text-xs sm:text-sm">
+                  Đã làm: 0/25 câu
+                </span>
+                <span id="correctBadge" class="px-3 py-1 rounded-full bg-[#dff4d2] border-2 border-[#4f8f3f] font-bold text-[#2c5b22] text-xs sm:text-sm">
+                  Đúng: 0
+                </span>
+                <span id="wrongBadge" class="px-3 py-1 rounded-full bg-[#fde4e4] border-2 border-[#c95252] font-bold text-[#8d2b2b] text-xs sm:text-sm">
+                  Sai: 0
+                </span>
+              </div>
+
+              <button onclick="resetQuiz()" class="px-4 py-1.5 rounded-full bg-[#fffef8] hover:bg-[#eef2d9] border-2 border-[#4f543e] font-bold text-sm text-[#4f543e] inline-flex items-center justify-center gap-1.5 transition cursor-pointer shrink-0">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                  <path d="M3 3v5h5"/>
+                </svg>
+                <span>Làm lại tất cả</span>
+              </button>
+            </div>
+
+            <!-- Bộ lọc nhanh -->
+            <div class="flex items-center gap-2 flex-wrap pt-1">
+              <button class="filter-pill active" data-filter="all" onclick="setQuizFilter('all')">Tất cả (25)</button>
+              <button class="filter-pill" data-filter="original" onclick="setQuizFilter('original')">10 câu gốc (1–10)</button>
+              <button class="filter-pill" data-filter="new" onclick="setQuizFilter('new')">15 câu mới (11–25)</button>
+            </div>
+          </div>
+          <div class="mt-3 h-3 rounded-full bg-[#e6ecd3] border border-[#94a362] overflow-hidden">
+            <div id="progressBar" class="h-full bg-[#87aa56] transition-all duration-300 rounded-full" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <!-- Thông báo hoàn thành (ẩn cho đến khi làm đủ 25 câu) -->
+        <div id="completionBanner" class="hidden cozy-card mb-4 bg-[#ecf8e5] border-[#5b994b]">
+          <div class="cozy-inner text-center py-4">
+            <div class="text-3xl mb-1">🎉🍎✨</div>
+            <h3 id="completionTitle" class="font-display text-xl font-bold text-[#2e6323]">Chúc mừng bạn đã hoàn thành 25 câu bài tập!</h3>
+            <p id="completionSubtitle" class="text-sm font-bold text-[#49693f] mt-1"></p>
+          </div>
+        </div>
+
+        <!-- Danh sách 25 câu hỏi sẽ được render bằng JS -->
+        <div id="quizContainer" class="space-y-4"></div>
+      </section>
+
+    </main>
+
+    <!-- 5. Footer kẻ sọc xanh olive giống ảnh mẫu -->
+    <div class="browser-footer-plaid"></div>
+    <div class="footer-stripes">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div class="absolute inset-0 flex items-center justify-center text-xs sm:text-sm font-bold text-[#3f462d] drop-shadow-[0_1px_0_rgba(255,255,255,0.5)]">
+        ( Học tiếng Anh vui mỗi ngày 🍎 )
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Dữ liệu 25 câu hỏi trắc nghiệm (10 câu gốc từ Noun.pdf + 15 câu mở rộng)
+    const QUIZ_DATA = [
+      {
+        id: 1,
+        question: 'Vị trí nào sau đây KHÔNG phải là vị trí thông thường của một danh từ?',
+        options: {
+          A: 'Đứng đầu câu làm chủ ngữ',
+          B: 'Đứng sau trạng từ thể cách',
+          C: 'Đứng sau tính từ sở hữu',
+          D: 'Đứng sau giới từ'
+        },
+        correct: 'B',
+        explanation: 'Trạng từ thể cách bổ nghĩa cho Động từ hoặc Tính từ, không thể đứng trước và bổ nghĩa cho Danh từ trực tiếp được.'
+      },
+      {
+        id: 2,
+        question: 'Hậu tố nào sau đây là dấu hiệu đặc trưng của Danh từ chỉ người nhận hành động?',
+        options: {
+          A: '-ness',
+          B: '-ee',
+          C: '-ment',
+          D: '-ism'
+        },
+        correct: 'B',
+        explanation: 'Đuôi "-ee" chỉ người nhận hành động (VD: employee - người làm thuê, interviewee - người được phỏng vấn).'
+      },
+      {
+        id: 3,
+        question: 'Từ nào sau đây thuộc loại danh từ chỉ khái niệm/sự việc dựa vào hậu tố?',
+        options: {
+          A: 'develop',
+          B: 'development',
+          C: 'developing',
+          D: 'developed'
+        },
+        correct: 'B',
+        explanation: 'Đuôi "-ment" là đuôi tạo danh từ từ động từ (develop → development: sự phát triển).'
+      },
+      {
+        id: 4,
+        question: 'Danh từ nào dưới đây là Danh từ KHÔNG đếm được (Uncountable Noun)?',
+        options: {
+          A: 'information',
+          B: 'book',
+          C: 'apple',
+          D: 'computer'
+        },
+        correct: 'A',
+        explanation: '"Information" (thông tin) là danh từ không đếm được điển hình trong các bài thi tiếng Anh, không dùng dạng "informations".'
+      },
+      {
+        id: 5,
+        question: 'Từ chỉ số lượng nào sau đây đi kèm được với Danh từ không đếm được?',
+        options: {
+          A: 'many',
+          B: 'few',
+          C: 'much',
+          D: 'a number of'
+        },
+        correct: 'C',
+        explanation: '"Much" dùng với danh từ không đếm được; các từ "many, few, a number of" chỉ dùng với danh từ đếm được số nhiều.'
+      },
+      {
+        id: 6,
+        question: 'Đuôi nào sau đây là dấu hiệu nhận biết của Danh từ chỉ một học thuyết, chủ nghĩa?',
+        options: {
+          A: '-ism',
+          B: '-ity',
+          C: '-ance',
+          D: '-ant'
+        },
+        correct: 'A',
+        explanation: 'Đuôi "-ism" chỉ một hệ thống tư tưởng, chủ nghĩa hoặc học thuyết (VD: capitalism - chủ nghĩa tư bản).'
+      },
+      {
+        id: 7,
+        question: 'Trong câu "Thank you for your assistance", từ "assistance" là danh từ vì đứng sau từ loại nào?',
+        options: {
+          A: 'Động từ thường',
+          B: 'Tính từ sở hữu',
+          C: 'Trạng từ chỉ tần suất',
+          D: 'Liên từ tương quan'
+        },
+        correct: 'B',
+        explanation: '"your" là tính từ sở hữu, theo quy tắc ngữ pháp bắt buộc theo sau phải là một danh từ hoặc cụm danh từ.'
+      },
+      {
+        id: 8,
+        question: 'Từ nào sau đây vừa có hậu tố chỉ người, vừa đóng vai trò danh từ?',
+        options: {
+          A: 'science',
+          B: 'scientific',
+          C: 'scientist',
+          D: 'scientifically'
+        },
+        correct: 'C',
+        explanation: 'Đuôi "-ist" chỉ người làm nghiên cứu hoặc chuyên gia trong một lĩnh vực (scientist: nhà khoa học).'
+      },
+      {
+        id: 9,
+        question: 'Điểm khác biệt lớn nhất của Danh từ không đếm được là gì?',
+        options: {
+          A: 'Luôn đứng cuối câu',
+          B: 'Không đi trực tiếp với mạo từ a/an',
+          C: 'Thường đi kèm trạng từ',
+          D: 'Luôn thêm đuôi "-s" số nhiều'
+        },
+        correct: 'B',
+        explanation: 'Vì không đếm được (số lượng là 1, 2, 3...) nên Danh từ không đếm được không bao giờ đi kèm mạo từ "a" hay "an" (nghĩa là một).'
+      },
+      {
+        id: 10,
+        question: 'Đuôi "-ity" (như trong ability, reality) giúp nhận diện từ loại nào?',
+        options: {
+          A: 'Danh từ',
+          B: 'Động từ',
+          C: 'Tính từ',
+          D: 'Trạng từ'
+        },
+        correct: 'A',
+        explanation: 'Đuôi "-ity" hoặc "-ty" là hậu tố phổ biến cấu tạo nên danh từ chỉ tính chất, trạng thái (ability: năng lực).'
+      },
+      // --- 15 CÂU HỎI MỚI (11 - 25) ---
+      {
+        id: 11,
+        question: 'Chọn từ đúng để hoàn thành câu: "The _______ of the internet has changed our lives."',
+        options: {
+          A: 'invent',
+          B: 'invention',
+          C: 'inventive',
+          D: 'inventively'
+        },
+        correct: 'B',
+        explanation: 'Chỗ trống đứng sau mạo từ "The" và trước giới từ "of", nên cần một Danh từ làm chủ ngữ. "Invention" (sự phát minh) có đuôi "-tion" là danh từ.'
+      },
+      {
+        id: 12,
+        question: 'Từ nào sau đây là Danh từ chỉ người làm nghề nhạc sĩ?',
+        options: {
+          A: 'music',
+          B: 'musical',
+          C: 'musician',
+          D: 'musically'
+        },
+        correct: 'C',
+        explanation: 'Đuôi "-ian" là hậu tố phổ biến tạo danh từ chỉ người trong một lĩnh vực/nghề nghiệp (musician: nhạc sĩ).'
+      },
+      {
+        id: 13,
+        question: 'Chọn đáp án đúng: "She gave me some very useful _______ before the interview."',
+        options: {
+          A: 'advice',
+          B: 'advices',
+          C: 'an advice',
+          D: 'advise'
+        },
+        correct: 'A',
+        explanation: '"Advice" (lời khuyên) là danh từ KHÔNG đếm được nên không thêm "-s" và không đi với "an". ("Advise" là động từ).'
+      },
+      {
+        id: 14,
+        question: 'Trong câu "Good communication builds trust.", từ "communication" giữ vai trò gì?',
+        options: {
+          A: 'Tân ngữ (O)',
+          B: 'Chủ ngữ (S)',
+          C: 'Giới từ',
+          D: 'Tính từ'
+        },
+        correct: 'B',
+        explanation: '"Good communication" đứng ở đầu câu và trước động từ chính "builds", nên giữ vai trò là Chủ ngữ (S) của câu.'
+      },
+      {
+        id: 15,
+        question: 'Chọn từ loại phù hợp: "Everyone admires her _______ when facing difficult problems."',
+        options: {
+          A: 'confident',
+          B: 'confide',
+          C: 'confidence',
+          D: 'confidently'
+        },
+        correct: 'C',
+        explanation: 'Sau tính từ sở hữu "her" bắt buộc là một Danh từ. "Confidence" (sự tự tin) có đuôi "-ence" là danh từ.'
+      },
+      {
+        id: 16,
+        question: 'Danh từ nào sau đây KHÔNG đếm được?',
+        options: {
+          A: 'chair',
+          B: 'table',
+          C: 'furniture',
+          D: 'sofa'
+        },
+        correct: 'C',
+        explanation: '"Furniture" (đồ nội thất) là danh từ tập hợp KHÔNG đếm được trong tiếng Anh; còn chair, table, sofa đều đếm được.'
+      },
+      {
+        id: 17,
+        question: 'Chọn lượng từ đúng: "How _______ luggage do you have for the trip?"',
+        options: {
+          A: 'many',
+          B: 'much',
+          C: 'few',
+          D: 'a'
+        },
+        correct: 'B',
+        explanation: '"Luggage" (hành lý) là danh từ KHÔNG đếm được, do đó phải dùng "much" (How much...?).'
+      },
+      {
+        id: 18,
+        question: 'Chọn dạng từ đúng: "His _______ made everyone in the room smile."',
+        options: {
+          A: 'happy',
+          B: 'happily',
+          C: 'happiness',
+          D: 'unhappy'
+        },
+        correct: 'C',
+        explanation: 'Sau tính từ sở hữu "His" cần một Danh từ. "Happiness" (niềm hạnh phúc) có hậu tố "-ness" chỉ trạng thái/cảm xúc.'
+      },
+      {
+        id: 19,
+        question: 'Hậu tố "-ant" trong các từ "assistant, accountant, consultant" dùng để chỉ nhóm từ nào?',
+        options: {
+          A: 'Danh từ chỉ người',
+          B: 'Danh từ chỉ địa điểm',
+          C: 'Tính từ mô tả cảm xúc',
+          D: 'Động từ chỉ hành động'
+        },
+        correct: 'A',
+        explanation: 'Hậu tố "-ant" tạo danh từ chỉ người thực hiện công việc/vai trò đó (assistant: trợ lý, accountant: kế toán, consultant: tư vấn viên).'
+      },
+      {
+        id: 20,
+        question: 'Chọn đáp án đúng: "We don\'t have _______ time left, so please hurry up!"',
+        options: {
+          A: 'many',
+          B: 'few',
+          C: 'much',
+          D: 'a few'
+        },
+        correct: 'C',
+        explanation: '"Time" (thời gian nói chung) là danh từ KHÔNG đếm được nên đi với "much" trong câu phủ định.'
+      },
+      {
+        id: 21,
+        question: 'Chọn từ đúng: "The _______ interviewed ten candidates for the new position."',
+        options: {
+          A: 'manage',
+          B: 'manager',
+          C: 'management',
+          D: 'manageable'
+        },
+        correct: 'B',
+        explanation: 'Chủ ngữ thực hiện hành động "interviewed" (phỏng vấn) phải là người. "Manager" (người quản lý) có đuôi "-er" chỉ người.'
+      },
+      {
+        id: 22,
+        question: 'Câu nào sau đây sử dụng Danh từ KHÔNG đếm được ĐÚNG ngữ pháp?',
+        options: {
+          A: 'The news are very surprising.',
+          B: 'I have a good news for you.',
+          C: 'The news is very surprising.',
+          D: 'He gave me many news.'
+        },
+        correct: 'C',
+        explanation: '"News" (tin tức) tuy có chữ "-s" nhưng là danh từ KHÔNG đếm được, luôn chia động từ số ít ("is") và không đi với "a/many".'
+      },
+      {
+        id: 23,
+        question: 'Trong câu "They are discussing the importance of reading.", từ "importance" đứng sau từ loại nào?',
+        options: {
+          A: 'Giới từ',
+          B: 'Mạo từ',
+          C: 'Động từ to be',
+          D: 'Trạng từ'
+        },
+        correct: 'B',
+        explanation: 'Từ "importance" (tầm quan trọng) đứng ngay sau mạo từ "the" và trước giới từ "of".'
+      },
+      {
+        id: 24,
+        question: 'Chọn đáp án đúng: "There are only a _______ apples left in the basket."',
+        options: {
+          A: 'little',
+          B: 'much',
+          C: 'few',
+          D: 'amount'
+        },
+        correct: 'C',
+        explanation: '"Apples" là danh từ ĐẾM được số nhiều nên phải đi với "a few" (một vài). "A little" chỉ dùng cho danh từ không đếm được.'
+      },
+      {
+        id: 25,
+        question: 'Chọn dạng từ đúng: "Thank you for your warm _______ during my stay."',
+        options: {
+          A: 'hospitable',
+          B: 'hospitality',
+          C: 'hospitably',
+          D: 'hospital'
+        },
+        correct: 'B',
+        explanation: 'Sau cụm tính từ sở hữu + tính từ ("your warm...") cần một Danh từ chỉ khái niệm/tính chất. "Hospitality" (lòng hiếu khách) có đuôi "-ity" là đáp án đúng.'
+      }
+    ];
+
+    // Trạng thái ứng dụng
+    const TAB_ORDER = ['ly-thuyet', 'duoi-tu', 'bai-tap'];
+    let currentTab = 'ly-thuyet';
+    let currentFilter = 'all'; // 'all' | 'original' | 'new'
+    let soundEnabled = true;
+    let audioCtx = null;
+    let userAnswers = {}; // { [questionId]: 'A' | 'B' | 'C' | 'D' }
+
+    // Khởi tạo Web Audio API (an toàn trên mọi trình duyệt)
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, startOffset, duration, type = 'sine', volume = 0.14) {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime + startOffset);
+        gain.gain.setValueAtTime(0.001, ctx.currentTime + startOffset);
+        gain.gain.exponentialRampToValueAtTime(volume, ctx.currentTime + startOffset + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + startOffset + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + startOffset);
+        osc.stop(ctx.currentTime + startOffset + duration + 0.02);
+      } catch (e) {
+        // Bỏ qua nếu trình duyệt chặn âm thanh
+      }
+    }
+
+    // Hiệu ứng âm thanh trả lời đúng: C5 -> E5 -> G5
+    function playCorrectSound() {
+      playTone(523.25, 0, 0.14, 'triangle', 0.15);
+      playTone(659.25, 0.11, 0.16, 'triangle', 0.15);
+      playTone(783.99, 0.22, 0.26, 'sine', 0.14);
+    }
+
+    // Hiệu ứng âm thanh trả lời sai: E4 -> C4 nhẹ nhàng
+    function playWrongSound() {
+      playTone(329.63, 0, 0.16, 'sawtooth', 0.08);
+      playTone(261.63, 0.14, 0.24, 'sawtooth', 0.08);
+    }
+
+    // Hiệu ứng âm thanh click nhẹ
+    function playClickSound() {
+      playTone(600, 0, 0.05, 'sine', 0.06);
+    }
+
+    // Hiệu ứng âm thanh chúc mừng hoàn thành bài tập
+    function playCompleteSound() {
+      playTone(523.25, 0, 0.12, 'triangle', 0.14);
+      playTone(659.25, 0.1, 0.12, 'triangle', 0.14);
+      playTone(783.99, 0.2, 0.12, 'triangle', 0.14);
+      playTone(1046.5, 0.3, 0.35, 'sine', 0.15);
+    }
+
+    // Bật / tắt âm thanh
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      const icon = document.getElementById('soundIcon');
+      if (icon) icon.textContent = soundEnabled ? '🔊' : '🔇';
+      if (soundEnabled) playClickSound();
+    }
+
+    // Chuyển đổi giữa 3 tab
+    function switchTab(tabId) {
+      if (!TAB_ORDER.includes(tabId)) return;
+      currentTab = tabId;
+      playClickSound();
+
+      document.querySelectorAll('.folder-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === `panel-${tabId}`);
+      });
+
+      const urlDisplay = document.getElementById('urlDisplay');
+      if (urlDisplay) urlDisplay.textContent = `english-nouns.study/${tabId}`;
+    }
+
+    // Điều hướng nút mũi tên trái/phải trên thanh địa chỉ
+    function goHistory(direction) {
+      const idx = TAB_ORDER.indexOf(currentTab);
+      const nextIdx = (idx + direction + TAB_ORDER.length) % TAB_ORDER.length;
+      switchTab(TAB_ORDER[nextIdx]);
+    }
+
+    // Làm mới tab hiện tại
+    function refreshCurrentTab() {
+      playClickSound();
+      if (currentTab === 'bai-tap') {
+        renderQuiz();
+      } else {
+        switchTab(currentTab);
+      }
+    }
+
+    // Bộ lọc nhanh câu hỏi
+    function setQuizFilter(filter) {
+      currentFilter = filter;
+      playClickSound();
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === filter);
+      });
+      renderQuiz();
+    }
+
+    // Render danh sách câu hỏi theo bộ lọc và giữ nguyên trạng thái đã trả lời
+    function renderQuiz() {
+      const container = document.getElementById('quizContainer');
+      container.innerHTML = '';
+
+      const filtered = QUIZ_DATA.filter(q => {
+        if (currentFilter === 'original') return q.id <= 10;
+        if (currentFilter === 'new') return q.id >= 11;
+        return true;
+      });
+
+      filtered.forEach(q => {
+        const answeredChoice = userAnswers[q.id];
+        const isAnswered = Boolean(answeredChoice);
+        const isCorrect = isAnswered && answeredChoice === q.correct;
+
+        const card = document.createElement('div');
+        card.className = 'cozy-card';
+        card.id = `q-card-${q.id}`;
+
+        const optionsHtml = ['A', 'B', 'C', 'D'].map(letter => {
+          let extraClass = '';
+          if (isAnswered) {
+            if (letter === q.correct) extraClass = 'correct';
+            else if (letter === answeredChoice && !isCorrect) extraClass = 'wrong';
+          }
+          return `
+            <button
+              type="button"
+              class="quiz-option ${extraClass}"
+              id="q-${q.id}-opt-${letter}"
+              ${isAnswered ? 'disabled' : ''}
+              onclick="selectAnswer(${q.id}, '${letter}')"
+            >
+              <span class="opt-badge">${letter}</span>
+              <span>${q.options[letter]}</span>
+            </button>
+          `;
+        }).join('');
+
+        let statusText = 'Chưa trả lời';
+        let statusClass = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#eef2d9] text-[#5c683d]';
+        if (isAnswered) {
+          if (isCorrect) {
+            statusText = '✓ Chính xác!';
+            statusClass = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#dff4d2] text-[#2c5b22]';
+          } else {
+            statusText = `✗ Đáp án đúng: ${q.correct}`;
+            statusClass = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#fde4e4] text-[#8d2b2b]';
+          }
+        }
+
+        const explainHtml = isAnswered ? `
+          <div id="q-explain-${q.id}" class="explanation-box ${isCorrect ? 'is-correct' : 'is-wrong'}">
+            <p class="font-extrabold mb-1 ${isCorrect ? 'text-[#2c5b22]' : 'text-[#8d2b2b]'}">
+              ${isCorrect ? '🎉 Tuyệt vời! Bạn đã chọn đúng.' : `💡 Tiếc quá! Đáp án đúng là ${q.correct}.`}
+            </p>
+            <p><strong>Giải thích:</strong> ${q.explanation}</p>
+          </div>
+        ` : `<div id="q-explain-${q.id}" class="hidden"></div>`;
+
+        card.innerHTML = `
+          <div class="cozy-card-header">
+            <span>Câu ${q.id}</span>
+            <span id="q-status-${q.id}" class="${statusClass}">${statusText}</span>
+          </div>
+          <div class="cozy-inner">
+            <p class="font-bold text-sm sm:text-base mb-3 leading-snug">${q.question}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${optionsHtml}
+            </div>
+            ${explainHtml}
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+
+      updateProgressUI();
+    }
+
+    // Xử lý khi người dùng chọn đáp án
+    function selectAnswer(questionId, chosen) {
+      if (userAnswers[questionId]) return; // Đã khóa câu hỏi
+      userAnswers[questionId] = chosen;
+
+      const q = QUIZ_DATA.find(item => item.id === questionId);
+      const isCorrect = chosen === q.correct;
+
+      // Phát âm thanh ngay lập tức
+      if (isCorrect) {
+        playCorrectSound();
+      } else {
+        playWrongSound();
+      }
+
+      // Khóa toàn bộ 4 nút của câu hỏi này và tô màu
+      ['A', 'B', 'C', 'D'].forEach(letter => {
+        const btn = document.getElementById(`q-${questionId}-opt-${letter}`);
+        btn.disabled = true;
+        if (letter === q.correct) {
+          btn.classList.add('correct');
+        } else if (letter === chosen && !isCorrect) {
+          btn.classList.add('wrong');
+        }
+      });
+
+      // Cập nhật nhãn trạng thái trên đầu thẻ
+      const statusEl = document.getElementById(`q-status-${questionId}`);
+      if (isCorrect) {
+        statusEl.textContent = '✓ Chính xác!';
+        statusEl.className = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#dff4d2] text-[#2c5b22]';
+      } else {
+        statusEl.textContent = `✗ Đáp án đúng: ${q.correct}`;
+        statusEl.className = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#fde4e4] text-[#8d2b2b]';
+      }
+
+      // Hiện hộp giải thích ngay bên dưới câu hỏi
+      const explainEl = document.getElementById(`q-explain-${questionId}`);
+      explainEl.className = `explanation-box ${isCorrect ? 'is-correct' : 'is-wrong'}`;
+      explainEl.innerHTML = `
+        <p class="font-extrabold mb-1 ${isCorrect ? 'text-[#2c5b22]' : 'text-[#8d2b2b]'}">
+          ${isCorrect ? '🎉 Tuyệt vời! Bạn đã chọn đúng.' : `💡 Tiếc quá! Đáp án đúng là ${q.correct}.`}
+        </p>
+        <p><strong>Giải thích:</strong> ${q.explanation}</p>
+      `;
+
+      updateProgressUI();
+
+      // Nếu đã làm đủ 25 câu thì phát âm thanh chúc mừng
+      if (Object.keys(userAnswers).length === QUIZ_DATA.length) {
+        playCompleteSound();
+      }
+    }
+
+    // Cập nhật điểm số, số câu đúng/sai & thanh tiến độ
+    function updateProgressUI() {
+      const answeredCount = Object.keys(userAnswers).length;
+      let correctCount = 0;
+      let wrongCount = 0;
+      QUIZ_DATA.forEach(q => {
+        if (userAnswers[q.id]) {
+          if (userAnswers[q.id] === q.correct) correctCount++;
+          else wrongCount++;
+        }
+      });
+
+      document.getElementById('progressText').textContent = `Đã làm: ${answeredCount}/${QUIZ_DATA.length} câu`;
+      document.getElementById('correctBadge').textContent = `Đúng: ${correctCount}`;
+      document.getElementById('wrongBadge').textContent = `Sai: ${wrongCount}`;
+      document.getElementById('progressBar').style.width = `${(answeredCount / QUIZ_DATA.length) * 100}%`;
+
+      const banner = document.getElementById('completionBanner');
+      if (answeredCount === QUIZ_DATA.length) {
+        banner.classList.remove('hidden');
+        const subtitle = document.getElementById('completionSubtitle');
+        if (correctCount === 25) {
+          subtitle.textContent = `Xuất sắc tuyệt đối ${correctCount}/25 điểm! Bạn đã làm chủ hoàn toàn kiến thức về Danh từ rồi đó!`;
+        } else if (correctCount >= 18) {
+          subtitle.textContent = `Bạn đạt ${correctCount}/25 điểm — Rất giỏi! Xem lại các câu giải thích để đạt điểm tuyệt đối nhé.`;
+        } else {
+          subtitle.textContent = `Bạn đạt ${correctCount}/25 điểm. Hãy ôn lại Tab Lý thuyết & Đuôi từ rồi thử làm lại nhé!`;
+        }
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    // Làm lại bài tập
+    function resetQuiz() {
+      userAnswers = {};
+      playClickSound();
+      renderQuiz();
+    }
+
+    // Khởi chạy ứng dụng khi tải trang
+    window.addEventListener('DOMContentLoaded', () => {
+      renderQuiz();
+    });
+  </script>
+</body>
+</html>
